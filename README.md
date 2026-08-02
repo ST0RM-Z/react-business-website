@@ -1,12 +1,22 @@
-# Getting Started with Create React App
+# React Business Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A multi-page business website built with React and React Router, with Home, About, Contact, and Details pages plus a shared footer.
 
-## Available Scripts
+## Tech Stack
 
-In the project directory open terminal, you can run:
+- React, React Router
 
-### cd final-project
-### `npm start`
+## Getting Started
 
+```bash
+npm install
+npm start
+```
 
+## Live Demo
+
+[final-project-st0rm-z.vercel.app](https://final-project-st0rm-z.vercel.app)
+
+## Author
+
+Dhairya Arya
