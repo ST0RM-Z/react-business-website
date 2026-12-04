@@ -15,7 +15,7 @@ function App() {
         <Route path="about" element={<About />} />
         <Route path="contact" element={<Contact />} />
         <Route path="detail" element={<Details />} />
-        <Route path="*" elemecnt={<NoMatch />} />
+        <Route path="*" element={<NoMatch />} />
       </Routes>
       <Footer />
     </div>
