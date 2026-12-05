@@ -4,7 +4,6 @@ import { useLocation } from "react-router-dom";
 
 function Details() {
   let location = useLocation();
-  const { pd, name } = location.state;
   console.log(location.state.name);
   console.log(location.state.pd);
   return (
